@@ -1,0 +1,35 @@
+<resources>
+
+    <string name="app_name">TB-Application</string>
+    <string name="main_app_name">TRIP BUDDY</string>
+    <string name="content_Description">TripBuddy logo</string>
+    <string name="view_gallery">View Gallery</string>
+    <string name="plan_trip">Plan Trip</string>
+    <string name="create_memory">Create Memory</string>
+    <string name="welcome_message">Welcome to TripBuddy Dashboard!</string>
+    <string name="continue_message">Continue</string>
+    <string name="hint_destination">Enter Destination</string>
+    <string name="hint_start_date">Start Date</string>
+    <string name="hint_end_date">End Date</string>
+    <string name="hint_notes">Notes</string>
+    <string name="select_activities_button">Select Activities</string>
+    <string name="no_activities_selected">No activities selected</string>
+    <string name="save_trip">Save Trip</string>
+    <string name="add_expenses">Add Expenses</string>
+    <string name="total_budget">Total Budget: $0.00</string>
+    <string name="discount">Discount: $0.00</string>
+    <string name="subtotal_summary">Subtotal: $0.00</string>
+    <string name="discount_summary">Discount: 10% ($0.00)</string>
+    <string name="total_summary">Total: $0.00</string>
+    <string name="memory_text">Enter your memory text</string>
+    <string name="pick_music">Pick Music Track</string>
+    <string name="no_track_selected">No track selected</string>
+    <string name="play_music">Play</string>
+    <string name="pause_music">Pause</string>
+    <string name="stop_music">Stop</string>
+    <string name="selected_music_track">Selected: %1$s</string>
+    <string name="music_stopped">Stopped</string>
+    <string name="music_paused">Paused</string>
+    <string name="music_playing">Playing: %1$s</string>
+    <string name="next_button_summary">Next</string>
+</resources>

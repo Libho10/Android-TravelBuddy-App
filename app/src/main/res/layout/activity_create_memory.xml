@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="1dp"
+    tools:context=".CreateMemoryActivity">
+
+    <EditText
+        android:id="@+id/memoryTextInput"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/memory_text"
+        android:textColorHint="@color/black"
+        android:inputType="textMultiLine"
+        android:minLines="4"
+        android:autofillHints="4"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/pickMusicButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="124dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/pick_music"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/memoryTextInput" />
+
+    <TextView
+        android:id="@+id/musicTrackNameTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/no_track_selected"
+        app:layout_constraintTop_toBottomOf="@id/pickMusicButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/playMusicButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/play_music"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/musicTrackNameTextView" />
+
+    <Button
+        android:id="@+id/pauseMusicButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/pause_music"
+        app:layout_constraintStart_toEndOf="@id/playMusicButton"
+        app:layout_constraintTop_toBottomOf="@id/musicTrackNameTextView" />
+
+    <Button
+        android:id="@+id/stopMusicButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/stop_music"
+        app:layout_constraintStart_toEndOf="@id/pauseMusicButton"
+        app:layout_constraintTop_toBottomOf="@id/musicTrackNameTextView" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
